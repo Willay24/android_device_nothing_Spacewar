@@ -538,4 +538,8 @@
     <bool name="config_ui_enableFadingMarquee">true</bool> 
     <!-- Does the device support color inversion -->
     <bool name="config_displayInversionAvailable">false</bool>
+
+    <!-- If true, the display will be shifted around in ambient mode. -->
+    <bool name="config_enableBurnInProtection">true</bool>
+
 </resources>
