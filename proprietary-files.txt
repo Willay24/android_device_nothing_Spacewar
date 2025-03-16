@@ -50,6 +50,7 @@ vendor/lib64/libadsprpc.so
 vendor/lib64/libmdsprpc.so
 vendor/lib64/libsdsprpc.so
 vendor/lib64/vendor.qti.hardware.dsp@1.0.so
+vendor/lib/libqtigef.so;MODULE_SUFFIX=_vendor
 
 # ADSP modules
 vendor/lib/rfsa/adsp/bm2n06.bin
