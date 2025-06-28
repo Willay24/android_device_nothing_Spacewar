@@ -16,6 +16,7 @@ debug.hwui.target_cpu_time_percent=30
 
 # Dalvik
 dalvik.vm.dex2oat64.enabled=true
+dalvik.vm.systemuicompilerfilter=speed-profile
 
 # DPM
 persist.vendor.dpm.feature=11
