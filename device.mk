@@ -370,6 +370,13 @@ PRODUCT_SYSTEM_PROPERTIES += \
 PRODUCT_VENDOR_PROPERTIES += \
     vendor.post_boot.parsed=1
 
+# Powerhal properties
+PRODUCT_SYSTEM_PROPERTIES += \
+    pm.sleep_mode=1
+
+PRODUCT_VENDOR_PROPERTIES += \
+    vendor.post_boot.parsed=1
+
 # Sensors
 PRODUCT_PACKAGES += \
     android.hardware.sensors-service.multihal \
