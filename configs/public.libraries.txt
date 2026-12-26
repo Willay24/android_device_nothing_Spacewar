@@ -21,3 +21,4 @@ libarcsoft_high_dynamic_range.so 64
 libarcsoft_dualcam_refocus_image.so 64
 libarcsoft_dualcam_refocus_video.so 64
 libarcsoft_mf_superresolution.so 64
+libarcsoft_hdr_detection.so 64

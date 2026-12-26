@@ -337,6 +337,9 @@ PRODUCT_PACKAGES += \
 # Nt-fwk
 $(call inherit-product, hardware/nothing/nt-fwk/nt-fwk.mk)
 
+# Nothing Camera
+$(call inherit-product, vendor/nothing/camera/nothing-camera.mk)
+
 # Power
 PRODUCT_PACKAGES += \
     android.hardware.power-service.lineage-libperfmgr \
